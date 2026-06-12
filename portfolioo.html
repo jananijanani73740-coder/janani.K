@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+ 
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9; 
+            margin: 0;/* Light grey HEX background */
+            padding: 20px;
+         }
+         h1{
+            text-align:centre;
+            color:#ffffff;
+            background-color:#007bff;
+            padding: 15px;
+            border-radius: 10px;
+         }
+         h2{
+            color:#007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 5px;
+         }
+         p,li {
+            font-size: 16px;
+            color:#333;
+}
+ul,ol {
+    background-color: white;
+    padding: 15px 35px;
+    border-radius: 8px;
+}
+.section {
+    background-color: white;
+    padding:15px;
+    margin-top:15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+        .color-hex {
+            color: #ffffff;          
+            background-color: #1e293b; 
+            padding: 10px;
+            margin-top: 15px;
+        }
+img{
+            display:block;
+            margin:20px auto;
+            border-square:50%;
+            border:5px solid  #4facfe;
+            transition:transform 1s;
+            width:200px;
+            height:200px;
+            max-width:100p%;
+            transition:transform 1s ease;
+        }
+        img:hover{
+            transform:rotate(360deg);
+        }
+        ul{
+            list-style-type: square;
+        }
+        li{
+            padding: 5px 0;
+        }
+        footer {
+            text-align: center;
+            background: #4facfe;
+            color: white;
+            padding:top: 20px;
+            margin-top:20px;
+        }
+        @keyframes fadeIn{
+            form{
+                opacity:0;
+                transform:translateY(30px);
+            }
+        }
+@media screen and(max-width:480px){
+    body{
+        background-color:#ff69b4;
+    }
+{
+    margin:10px;
+}
+        h1{
+            font-size:24;
+        }
+        h2{
+            font-size:20px;
+        }
+        img{
+            width:150px;
+            height:150px;
+        }
+        table{
+            font-size:14px;
+        }
+        p,li{
+            font-size:14px;
+        }
+    img{
+        width:100px;
+        max-width:180px;
+        height:auto;
+    }
+    @media screen and(max-width:768px){
+        h1{
+            font-size:30px;
+        }
+        img{
+            max-width:140px;
+        }
+    }
+}
+    </style>
+</head>
+</body>
+<center>
+    <h1>Janani</h1>
+    <h2>About Me</h2>
+    <p>I am a student learning web development.</p>
+
+    <h2>MY image</h2>w
+     <img src="image.jpeg" alt="My image"width="300"
+
+    <h2>Audio Example</h2>
+    <audio controls>
+    <source src="audio.mp3" type="audio/image">
+    </audio>
+    <h2>Video Example</h2>
+    <video width="400" controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+    <h2>Skills</h2>
+    <p>HTML, CSS, Java</p>
+
+    <h2>Contact</h2>
+    <p>Email: janani@example.com</p> 
+
+    <form action="#" method="post">
+
+`
+<label for="name"><b>Name:</b></label><br>
+<input type="text" id="name" name="name" required><br><br>
+
+<label for="email"><b>Email ID:</b></label><br>
+<input type="email" id="email" name="email" required><br><br>
+
+<label for="phone"><b>Phone Number:</b></label><br>
+<input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+<small>Enter a 10-digit phone number</small><br><br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Clear">
+```
+
+</form>
+
+</body>
+</html>
